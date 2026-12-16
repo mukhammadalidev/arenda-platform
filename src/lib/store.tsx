@@ -69,12 +69,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, [state, ready]);
 
   const signIn = useCallback((phone: string, role: Exclude<Role, "guest">) => {
+    const last4 = phone.replace(/\D/g, "").slice(-4);
     setState((s) => ({
       ...s,
       session: {
         role,
         phone,
-        name: role === "admin" ? "Platform admin" : "Guest " + phone.slice(-4),
+        name: role === "admin" ? "Platform admin" : `Guest ${last4}`,
       },
     }));
   }, []);
