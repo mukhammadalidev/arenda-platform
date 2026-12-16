@@ -21,7 +21,7 @@ export const LISTINGS: Listing[] = [
     deposit: 1500000,
     rating: 4.8,
     reviews: 64,
-    seed: 11,
+    seed: 0,
     summary:
       "Quiet courtyard building four minutes from the metro. Renovated in 2024, fibre internet, washing machine, and a desk that fits two monitors.",
     specs: [
@@ -45,7 +45,7 @@ export const LISTINGS: Listing[] = [
     deposit: 2000000,
     rating: 4.9,
     reviews: 128,
-    seed: 23,
+    seed: 5,
     summary:
       "A restored merchant house built around a shaded courtyard, five minutes on foot from Lyabi-Hauz. Carved ganch ceilings, three bedrooms, breakfast included.",
     specs: [
@@ -69,7 +69,7 @@ export const LISTINGS: Listing[] = [
     deposit: 1200000,
     rating: 4.7,
     reviews: 41,
-    seed: 37,
+    seed: 10,
     summary:
       "Top-floor studio looking straight at the Registan portals. Small but well planned, with a balcony wide enough for two chairs and a tea table.",
     specs: [
@@ -93,7 +93,7 @@ export const LISTINGS: Listing[] = [
     deposit: 900000,
     rating: 4.6,
     reviews: 22,
-    seed: 5,
+    seed: 3,
     summary:
       "Four bedrooms, a walled garden with a grape trellis, and room to park two cars. Suited to families staying a week or longer.",
     specs: [
@@ -117,7 +117,7 @@ export const LISTINGS: Listing[] = [
     deposit: 1800000,
     rating: 4.8,
     reviews: 37,
-    seed: 48,
+    seed: 4,
     summary:
       "Three rooms in a 2023 block with an underground car park and a guarded entrance. Furnished for longer corporate stays.",
     specs: [
@@ -141,7 +141,7 @@ export const LISTINGS: Listing[] = [
     deposit: 400000,
     rating: 4.5,
     reviews: 19,
-    seed: 61,
+    seed: 9,
     summary:
       "A private room with its own entrance in a working family home. Dinner with the hosts on request; the cheapest way to stay near the bazaar.",
     specs: [
@@ -165,7 +165,7 @@ export const LISTINGS: Listing[] = [
     deposit: 600000,
     rating: 4.4,
     reviews: 12,
-    seed: 74,
+    seed: 2,
     summary:
       "Two rooms ten minutes from the Savitsky museum, with a desk, fast internet, and a kitchen stocked for cooking rather than reheating.",
     specs: [
@@ -189,7 +189,7 @@ export const LISTINGS: Listing[] = [
     deposit: 2000000,
     rating: 4.7,
     reviews: 93,
-    seed: 15,
+    seed: 12,
     summary:
       "The default city car in Uzbekistan: cheap on fuel, easy to park, and serviced every 10,000 km. Delivered to your address inside Tashkent.",
     specs: [
@@ -213,7 +213,7 @@ export const LISTINGS: Listing[] = [
     deposit: 5000000,
     rating: 4.9,
     reviews: 48,
-    seed: 29,
+    seed: 6,
     summary:
       "Taken mostly for weddings and airport runs. Leather interior, tinted glass, and a driver available for an extra fee.",
     specs: [
@@ -237,7 +237,7 @@ export const LISTINGS: Listing[] = [
     deposit: 3500000,
     rating: 4.8,
     reviews: 31,
-    seed: 42,
+    seed: 1,
     summary:
       "Higher clearance than a saloon, which matters on the mountain roads to Urgut and Amankutan. Booked most often for three-day trips.",
     specs: [
@@ -261,7 +261,7 @@ export const LISTINGS: Listing[] = [
     deposit: 4000000,
     rating: 4.6,
     reviews: 27,
-    seed: 56,
+    seed: 11,
     summary:
       "Eight seats and a boot that takes eight suitcases. Taken by tour groups doing Buxoro, Samarqand and Xiva in one week.",
     specs: [
@@ -285,7 +285,7 @@ export const LISTINGS: Listing[] = [
     deposit: 1200000,
     rating: 4.3,
     reviews: 58,
-    seed: 68,
+    seed: 9,
     summary:
       "The cheapest reliable option in Qarshi. Manual gearbox, gas and petrol, and no surprises — booked by students and by drivers working the region.",
     specs: [
