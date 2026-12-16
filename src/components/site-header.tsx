@@ -1,17 +1,32 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { useStore } from "@/lib/store";
 
 const NAV = [
-  { href: "/listings?category=home", label: "Homes", match: "home" },
-  { href: "/listings?category=car", label: "Cars", match: "car" },
-  { href: "/bookings", label: "Bookings", match: "/bookings" },
+  { href: "/listings?category=home", label: "Homes", category: "home" },
+  { href: "/listings?category=car", label: "Cars", category: "car" },
+  { href: "/bookings", label: "Bookings", path: "/bookings" },
 ];
 
 export function SiteHeader() {
+  return (
+    <Suspense fallback={<HeaderShell />}>
+      <HeaderInner />
+    </Suspense>
+  );
+}
+
+function HeaderShell() {
+  return <header className="h-16 border-b border-line bg-sand" />;
+}
+
+function HeaderInner() {
   const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const category = searchParams.get("category");
   const { session, signOut, ready } = useStore();
 
   return (
@@ -24,10 +39,9 @@ export function SiteHeader() {
 
         <nav className="hidden items-center gap-1 sm:flex">
           {NAV.map((item) => {
-            const active =
-              item.match.startsWith("/")
-                ? pathname === item.match
-                : pathname === "/listings";
+            const active = item.path
+              ? pathname === item.path
+              : pathname === "/listings" && category === item.category;
             return (
               <Link
                 key={item.href}
