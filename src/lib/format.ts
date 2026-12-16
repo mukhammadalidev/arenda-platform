@@ -4,6 +4,7 @@ export function som(value: number): string {
 }
 
 export function somShort(value: number): string {
+  if (value === 0) return "0 so'm";
   if (value >= 1_000_000) {
     const m = value / 1_000_000;
     return `${m % 1 === 0 ? m : m.toFixed(1)}m so'm`;
