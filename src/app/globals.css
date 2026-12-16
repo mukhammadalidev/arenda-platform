@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+/*
+  Arenda — visual language
+  Palette drawn from Bukhara and Samarkand majolica tilework: lapis and
+  turquoise glaze over sandstone and fired brick.
+*/
+
+@theme {
+  --color-ink: #0e2a33;
+  --color-ink-soft: #1c4250;
+  --color-lapis: #17547f;
+  --color-lapis-deep: #103b5b;
+  --color-turquoise: #2a9d9a;
+  --color-turquoise-soft: #d3eceb;
+  --color-sand: #f4efe6;
+  --color-sand-deep: #ebe3d5;
+  --color-paper: #fbf8f3;
+  --color-clay: #b9552f;
+  --color-clay-soft: #f6e3da;
+  --color-line: #ddd3c3;
+  --color-line-strong: #c6b9a3;
+  --color-muted: #6c7b80;
+
+  --font-display: var(--font-anton), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9063rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.3125rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.3125rem;
+  --text-4xl: 3.125rem;
+  --text-5xl: 4.1875rem;
+  --text-6xl: 5.5625rem;
+
+  --radius-tile: 2px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-sand);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv05" 1;
+  }
+
+  ::selection {
+    background-color: var(--color-turquoise);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-turquoise);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  /* The display face is a tall condensed grotesque; it needs air between
+     letters at large sizes and sits optically high, so nudge it down. */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.005em;
+    line-height: 0.92;
+    text-transform: uppercase;
+  }
+
+  .rule {
+    border-top: 1px solid var(--color-line);
+  }
+
+  .field {
+    width: 100%;
+    background-color: var(--color-paper);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-tile);
+    padding: 0.625rem 0.75rem;
+    font-size: var(--text-sm);
+    color: var(--color-ink);
+  }
+
+  .field::placeholder {
+    color: var(--color-muted);
+  }
+
+  .field:focus {
+    border-color: var(--color-turquoise);
+    outline: none;
+    box-shadow: 0 0 0 3px var(--color-turquoise-soft);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-tile);
+    padding: 0.6875rem 1.125rem;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    line-height: 1;
+    transition: background-color 120ms ease, color 120ms ease,
+      border-color 120ms ease;
+  }
+
+  .btn-primary {
+    background-color: var(--color-lapis);
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--color-lapis-deep);
+  }
+
+  .btn-ghost {
+    border: 1px solid var(--color-line-strong);
+    color: var(--color-ink);
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--color-ink);
+  }
+
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
