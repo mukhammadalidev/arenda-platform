@@ -3,7 +3,7 @@
 A rental marketplace for Uzbekistan: homes and cars listed by the day, booked
 through a request that the owner approves before anyone pays.
 
-**Live demo:** _(added after deployment)_
+**Live demo:** https://arenda-two.vercel.app
 
 This is a portfolio project, not a running business. The listings are invented,
 the phone code is shown on screen instead of being sent by SMS, and no card is
