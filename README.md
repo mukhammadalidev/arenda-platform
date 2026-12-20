@@ -1,5 +1,7 @@
 # Arenda
 
+![Arenda](docs/cover.png)
+
 A rental marketplace for Uzbekistan: homes and cars listed by the day, booked
 through a request that the owner approves before anyone pays.
 
